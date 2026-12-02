@@ -1,5 +1,5 @@
 /* Halny Transfer
-   Layout and components follow DESIGN.md (pill CTAs, 16px cards, alternating bands).
+   Pill CTAs, 16px cards, alternating bands.
    Visual values follow the landing-page-design skill (Geist, Tailwind type scale, spacing scale, motion). */
 
 :root {
@@ -44,7 +44,7 @@
   --r-3xl: 24px;
   --r-pill: 9999px;
 
-  /* Elevation from DESIGN.md */
+  /* Elevation */
   --shadow-1: 0 4px 16px rgba(14, 59, 46, 0.12);
   --shadow-2: 0 4px 16px rgba(14, 59, 46, 0.16);
   --shadow-3: 0 2px 8px rgba(14, 59, 46, 0.16);
